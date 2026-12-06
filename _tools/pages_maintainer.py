@@ -438,6 +438,11 @@ def main(argv: list[str] | None = None) -> int:
         if args.fallback and not status["due"]:
             _print({**status, "action": "skip"}, args.json)
             return 0
+        index = Path(args.repo) / "index.html"
+        if index.is_file() and "Moved to open201miles.github.io" in index.read_text(encoding="utf-8"):
+            # Seit 2026-12-06 nur Weiterleitung; ein Neubau hier würde sie überschreiben.
+            raise MaintainerError("this repository only forwards to open201miles.github.io since 2026-12-06; "
+                                  "run the maintainer in a clone of open201miles/open201miles.github.io")
         result = run_maintainer(
             args.repo,
             args.ai_root,
