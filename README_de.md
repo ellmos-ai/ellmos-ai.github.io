@@ -1,3 +1,5 @@
+> **Umgezogen:** Diese Seite liegt jetzt unter **[open201miles.github.io](https://open201miles.github.io)** (Repository [open201miles/open201miles.github.io](https://github.com/open201miles/open201miles.github.io)). Die Seiten hier leiten nur noch dorthin weiter.
+
 <img src="assets/banner.png" width="100%" alt="ellmos-ai.github.io Banner">
 
 # ellmos-ai.github.io — Interaktive Karten des ellmos-Ökosystems
