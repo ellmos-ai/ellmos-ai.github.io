@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/ellmos-ai/ellmos-ai.github.io"><img src="https://img.shields.io/badge/version-0.1.3-blue" alt="Version 0.1.3"></a>
   <a href="https://github.com/ellmos-ai/ellmos-ai.github.io/actions/workflows/ci.yml"><img src="https://img.shields.io/badge/CI-passing-brightgreen" alt="CI Status"></a>
-  <a href="tests/"><img src="https://img.shields.io/badge/tests-38%20passed%20%7C%20100%25%20green-brightgreen" alt="Tests 38 Passed"></a>
+  <a href="tests/"><img src="https://img.shields.io/badge/tests-40%20passed%20%7C%20100%25%20green-brightgreen" alt="Tests 40 Passed"></a>
   <a href="https://www.python.org"><img src="https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue" alt="Python 3.10+"></a>
   <a href="https://github.com/ellmos-ai/ellmos-ai.github.io"><img src="https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20%7C%20macOS-blue" alt="Platforms"></a>
   <a href="https://ellmos-ai.github.io"><img src="https://img.shields.io/badge/web%20ui-Static%20HTML5%20%26%20Vanilla%20JS-informational" alt="Web UI"></a>
@@ -15,10 +15,12 @@
   <a href="SECURITY.md"><img src="https://img.shields.io/badge/security-Local--First%20%2F%20Non--Elevation-success" alt="Security: Non-Elevation"></a>
   <a href="SECURITY.md"><img src="https://img.shields.io/badge/security%20SLA-48h%20Response%20%7C%205d%20Triage-blue" alt="Security SLA"></a>
   <a href="https://github.com/astral-sh/ruff"><img src="https://img.shields.io/badge/code%20style-ruff-black" alt="Code Style: Ruff"></a>
-  <a href="https://github.com/ellmos-ai"><img src="https://img.shields.io/badge/ecosystem-ellmos--ai-informational" alt="Ecosystem: ellmos-ai"></a>
+  <a href="https://github.com/open201miles"><img src="https://img.shields.io/badge/ecosystem-open201miles%20%2F%20mile201-informational" alt="Ecosystem: open201miles / mile201"></a>
+  <a href="https://github.com/13upto200"><img src="https://img.shields.io/badge/tools-13upto200-blue" alt="Tools: 13upto200"></a>
   <a href="https://github.com/open-bricks"><img src="https://img.shields.io/badge/umbrella-open--bricks-blueviolet" alt="Umbrella: open-bricks"></a>
   <a href="llms.txt"><img src="https://img.shields.io/badge/LLM--Ready-llms.txt-orange" alt="LLM Ready"></a>
-  <a href="https://github.com/ellmos-ai/ellmos-ai.github.io"><img src="https://img.shields.io/badge/last--checked-2026--10--02-blue" alt="Last Checked"></a>
+  <a href="sitemap.xml"><img src="https://img.shields.io/badge/SEO-robots.txt%20%2B%20sitemap.xml-brightgreen" alt="SEO: robots.txt + sitemap.xml"></a>
+  <a href="https://github.com/ellmos-ai/ellmos-ai.github.io"><img src="https://img.shields.io/badge/last--checked-2026--12--20-blue" alt="Last Checked"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/contributing-guidelines-brightgreen" alt="Contributing: Guidelines"></a>
   <a href="THIRD_PARTY_LICENSES.txt"><img src="https://img.shields.io/badge/Level%201%20SBOM-plain--text-blue" alt="Level 1 SBOM: Plain Text"></a>
   <a href="NOTICE"><img src="https://img.shields.io/badge/notice-attribution-blue" alt="Notice: Attribution"></a>
@@ -28,7 +30,8 @@
 <p align="center"><strong>English</strong> · <a href="README_de.md">Deutsch</a> · <a href="https://ellmos-ai.github.io">Live Site</a></p>
 
 > [!NOTE]
-> For AI agent context, automated crawler schemas, and architectural invariants, see [`llms.txt`](llms.txt).
+> **Ecosystem transition (`open201miles` / `mile201`):** Public-facing ecosystem modules are migrating to [`open201miles`](https://github.com/open201miles) (`mile201`, legacy code `mile200`) and standalone tools to [`13upto200`](https://github.com/13upto200). This site remains live at `https://ellmos-ai.github.io` during the transition, and verified sibling links below point directly to their live public destinations.
+> For AI agent context, automated crawler schemas, and architectural invariants, see [`llms.txt`](llms.txt) (alongside [`robots.txt`](robots.txt) and [`sitemap.xml`](sitemap.xml)).
 > All deployed web pages execute 100% offline inside the client's browser with zero external telemetry, zero tracking, and zero third-party CDNs.
 
 ---
@@ -69,9 +72,9 @@ Live at **https://ellmos-ai.github.io**
 `ellmos-ai.github.io` serves as the public graphical surface of the ellmos modular construction kit. It translates internal module registries, composition recipes, and AI agent skills into human- and machine-readable static web experiences:
 
 1. **Module Circuit Map** ([`index.html`](https://ellmos-ai.github.io)): Visual, categorized circuit diagram illustrating how modules (MCP servers, proxies, runners, tools) connect and exchange information.
-2. **Ecosystem & 11 Architecture Pillars** ([`ecosystem.html`](https://ellmos-ai.github.io/ecosystem.html)): Unified overview of all 11 `.AI` architecture pillars and verified public `ellmos-ai` repositories.
-3. **Bundle Recipes** ([`bundles.html`](https://ellmos-ai.github.io/bundles.html)): Interactive walkthrough of 13 curated deployment recipes, detailing required and optional components for specific agent profiles.
-4. **Skill Library** ([`skills.html`](https://ellmos-ai.github.io/skills.html)): Searchable, live catalog of public agent skills (`SKILL.md`) with built-in viewer and clipboard integration.
+2. **Ecosystem & 11 Architecture Pillars** ([`ecosystem.html`](https://ellmos-ai.github.io/ecosystem.html)): Unified overview of all 11 `.AI` architecture pillars (`57` public modules, `9` public MCP servers, `168` public skills, and `76` repository links).
+3. **Bundle Recipes** ([`bundles.html`](https://ellmos-ai.github.io/bundles.html)): Interactive walkthrough of 13 cleared deployment recipes (wave 1 of 33), detailing required and optional components for specific agent profiles.
+4. **Skill Library** ([`skills.html`](https://ellmos-ai.github.io/skills.html)): Searchable, live catalog of 168 public agent skills (`SKILL.md`) with built-in viewer and clipboard integration.
 5. **Stack Composer & Plugin Directory** ([`stack-composer.html`](https://ellmos-ai.github.io/stack-composer.html), [`plugins.html`](https://ellmos-ai.github.io/plugins.html)): Interactive visual assembly tool enabling developers to compose valid module stacks with live rule enforcement and export to standard `stack.v2.json`.
 6. **Zero-Egress Static Privacy**: Pure HTML5/CSS3/Vanilla JS execution in the user's browser with 0 external requests and 0 third-party CDNs.
 7. **Bilingual Navigation Parity**: Symmetrical documentation and reciprocal HTML anchor aliases across English and German.
@@ -197,9 +200,11 @@ flowchart TB
 
     subgraph Pages["2. Public Interactive Web Applications"]
         P1["index.html<br/>Module Circuit Map"]
-        P2["bundles.html<br/>13 Curated Bundle Recipes"]
-        P3["skills.html<br/>Public Skill Library Viewer"]
-        P4["stack-composer.html<br/>Interactive Stack Composer"]
+        P2["ecosystem.html<br/>11 Pillars & Public Repos"]
+        P3["bundles.html<br/>13/33 Bundle Recipes"]
+        P4["skills.html<br/>168 Public Skills Viewer"]
+        P5["stack-composer.html<br/>Interactive Stack Composer"]
+        P6["plugins.html<br/>Plugin Privacy & Support"]
     end
 
     subgraph Maintainer["3. Automated Maintenance Layer"]
@@ -227,6 +232,8 @@ flowchart TB
     P2 --> UI
     P3 --> UI
     P4 --> UI
+    P5 --> UI
+    P6 --> UI
 
     PM --> State
     PM --> Security
@@ -264,7 +271,7 @@ sequenceDiagram
         Runner-->>Admin: Immediate Abort (0 Artifacts Modified)
     else Leak Free & Parity Verified
         Leak-->>Runner: Verification Passed (100% Clean)
-        Runner->>Artifacts: Write Updated index, bundles, skills, stack-composer
+        Runner->>Artifacts: Write Updated index, ecosystem, bundles, skills, stack-composer (plugins maintained separately)
         Runner->>Tests: Run Pytest & Ruff Static Analysis
         Tests-->>Runner: All Tests Passed (100% Green)
         alt Generated Content Changed from HEAD
@@ -317,9 +324,11 @@ The project strictly guarantees 10 operational and architectural invariants:
 | Page | File | Primary Features | Target Audience | Privacy & Execution |
 |---|---|---|---|---|
 | **Module Circuit Map** | [`index.html`](https://ellmos-ai.github.io) | Visual diagram of functional ecosystem clusters, module search, purpose tooltips, bilingual descriptions. | Developers, Architects, AI Agents | 100% client-side rendering, zero telemetry |
-| **Bundle Recipes** | [`bundles.html`](https://ellmos-ai.github.io/bundles.html) | 13 pre-composed ecosystem recipes, component breakdown, module tiers (required / optional). | System Integrators, Teams | Pure static tables, instant offline filter |
-| **Skill Library** | [`skills.html`](https://ellmos-ai.github.io/skills.html) | Direct reader for public `SKILL.md` documents, categorized listing, copy-to-clipboard markdown. | Prompt Engineers, Agents | Local DOM reader, zero external APIs |
+| **Ecosystem & Repos** | [`ecosystem.html`](https://ellmos-ai.github.io/ecosystem.html) | 11 `.AI` architecture pillars, `57` public modules, `9` MCP servers, `168` skills, and `76` public repo links. | Architects, Evaluators, AI Agents | 100% static client-side view, zero telemetry |
+| **Bundle Recipes** | [`bundles.html`](https://ellmos-ai.github.io/bundles.html) | 13 cleared ecosystem recipes (wave 1 of 33), component breakdown, module tiers (required / optional). | System Integrators, Teams | Pure static tables, instant offline filter |
+| **Skill Library** | [`skills.html`](https://ellmos-ai.github.io/skills.html) | Direct reader for 168 public `SKILL.md` documents, categorized listing, copy-to-clipboard markdown. | Prompt Engineers, Agents | Local DOM reader, zero external APIs |
 | **Stack Composer** | [`stack-composer.html`](https://ellmos-ai.github.io/stack-composer.html) | Visual drag-and-drop stack builder, real-time compatibility rule validation, export to `stack.v2.json`. | Framework Engineers, DevOps | In-browser JSON generation & download |
+| **Plugin Privacy & Support** | [`plugins.html`](https://ellmos-ai.github.io/plugins.html) | Bilingual privacy disclosures, local data inventory, and support contacts for Claude Code plugins. | Security Officers, Plugin Users | Pure static HTML, zero telemetry |
 
 ---
 
@@ -442,26 +451,26 @@ Verification covers:
 <a id="geschwister-oekosystem"></a>
 ## 14. Sibling Ecosystem & Cross-Project Topology
 
-`ellmos-ai.github.io` visually surfaces and interconnects the broader tooling ecosystem across `ellmos-ai`, `dev-bricks`, `file-bricks`, `doc-bricks`, and `open-bricks`:
+`ellmos-ai.github.io` visually surfaces and interconnects the broader tooling ecosystem across `open201miles` (`mile201`), `13upto200`, and `open-bricks` (links verified live on 2026-12-20; legacy redirect paths are kept for reference):
 
-| Tool | Repository | Focus & Role in Ecosystem |
-|---|---|---|
-| **coma** | [ellmos-ai/coma](https://github.com/ellmos-ai/coma) | Multi-Agent Job Board & Provider Routing Bridge |
-| **clutch** | [ellmos-ai/clutch](https://github.com/ellmos-ai/clutch) | Provider-neutral routing for single tasks |
-| **MarbleRun** | [ellmos-ai/MarbleRun](https://github.com/ellmos-ai/MarbleRun) | Sequential agent loops & chain execution |
-| **policy-registry** | [ellmos-ai/policy-registry](https://github.com/ellmos-ai/policy-registry) | Policy governance & capability permission authority |
-| **system-explorer** | [ellmos-ai/system-explorer](https://github.com/ellmos-ai/system-explorer) | System-wide topology & stack inspection |
-| **sqlite-transit-sync** | [ellmos-ai/sqlite-transit-sync](https://github.com/ellmos-ai/sqlite-transit-sync) | Secure SQLite snapshot & sync pipeline |
-| **workflowhooker** | [ellmos-ai/workflowhooker](https://github.com/ellmos-ai/workflowhooker) | Workflow hooking & lifecycle event interceptor |
-| **memoryhooker** | [ellmos-ai/memoryhooker](https://github.com/ellmos-ai/memoryhooker) | Agent memory injection & provenance tracking |
-| **swarm_ai** | [ellmos-ai/swarm_ai](https://github.com/ellmos-ai/swarm_ai) | LLM swarm intelligence & consensus voting toolkit |
-| **ellmos-filecommander-mcp** | [ellmos-ai/ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | Local-First FileCommander MCP Server |
-| **ellmos-codecommander-mcp** | [ellmos-ai/ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | Local-First CodeCommander MCP Server |
-| **ellmos-controlcenter-mcp** | [ellmos-ai/ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | Unified AI Tools & Profiles Control Center MCP |
-| **DevCenter** | [dev-bricks/DevCenter](https://github.com/dev-bricks/DevCenter) | Developer workstation hub & process control |
-| **CodeBox** | [dev-bricks/CodeBox](https://github.com/dev-bricks/CodeBox) | Multi-language code runner & plugin platform |
-| **ProFiler** | [file-bricks/ProFiler](https://github.com/file-bricks/ProFiler) | Local-First file analysis & privacy traffic light |
-| **open-bricks** | [open-bricks/open-bricks](https://github.com/open-bricks) | Umbrella open-source developer tooling ecosystem |
+| Tool | Canonical Public Repository | Legacy Redirect | Focus & Role in Ecosystem |
+|---|---|---|---|
+| **coma** | [open201miles/coma](https://github.com/open201miles/coma) | `ellmos-ai/coma` | Multi-Agent Job Board & Provider Routing Bridge |
+| **clutch** | [open201miles/clutch](https://github.com/open201miles/clutch) | `ellmos-ai/clutch` | Provider-neutral routing for single tasks |
+| **marblerun** | [open201miles/marblerun](https://github.com/open201miles/marblerun) | `ellmos-ai/MarbleRun` | Sequential agent loops & chain execution |
+| **policy-registry** | [open201miles/policy-registry](https://github.com/open201miles/policy-registry) | `ellmos-ai/policy-registry` | Policy governance & capability permission authority |
+| **system-explorer** | [open201miles/system-explorer](https://github.com/open201miles/system-explorer) | `ellmos-ai/system-explorer` | System-wide topology & stack inspection |
+| **sqlite-transit-sync** | [open201miles/sqlite-transit-sync](https://github.com/open201miles/sqlite-transit-sync) | `ellmos-ai/sqlite-transit-sync` | Secure SQLite snapshot & sync pipeline |
+| **workflowhooker** | [open201miles/workflowhooker](https://github.com/open201miles/workflowhooker) | `ellmos-ai/workflowhooker` | Workflow hooking & lifecycle event interceptor |
+| **memoryhooker** | [open201miles/memoryhooker](https://github.com/open201miles/memoryhooker) | `ellmos-ai/memoryhooker` | Agent memory injection & provenance tracking |
+| **swarm_ai** | [open201miles/swarm_ai](https://github.com/open201miles/swarm_ai) | `ellmos-ai/swarm_ai` | LLM swarm intelligence & consensus voting toolkit |
+| **filecommander-mcp** | [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | `ellmos-ai/ellmos-filecommander-mcp` | Local-First FileCommander MCP Server |
+| **codecommander-mcp** | [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | `ellmos-ai/ellmos-codecommander-mcp` | Local-First CodeCommander MCP Server |
+| **controlcenter-mcp** | [open201miles/controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | `ellmos-ai/ellmos-controlcenter-mcp` | Unified AI Tools & Profiles Control Center MCP |
+| **DevCenter** | [13upto200/DevCenter](https://github.com/13upto200/DevCenter) | `dev-bricks/DevCenter` | Developer workstation hub & process control |
+| **CodeBox** | [13upto200/CodeBox](https://github.com/13upto200/CodeBox) | `dev-bricks/CodeBox` | Multi-language code runner & plugin platform |
+| **ProFiler** | [13upto200/ProFiler](https://github.com/13upto200/ProFiler) | `file-bricks/ProFiler` | Local-First file analysis & privacy traffic light |
+| **open-bricks** | [open-bricks/.github](https://github.com/open-bricks/.github) | [org](https://github.com/open-bricks) | Umbrella open-source developer tooling ecosystem |
 
 ---
 
@@ -486,7 +495,7 @@ For full license texts, compliance details, and the complete inventory, see [`TH
 <a id="maschinenlesbarer-kontext"></a>
 ## 16. Machine-Readable LLM Context & Agent Protocol
 
-Autonomous agents and LLM scrapers can query [`llms.txt`](llms.txt) for structured metadata, schema contracts, invariant declarations, and tool definitions. The document adheres to modern LLM scraper conventions and serves as the single source of truth for automated agent orchestration.
+Autonomous agents and search crawlers can query [`llms.txt`](llms.txt) for structured metadata, schema contracts, invariant declarations, and tool definitions, plus [`robots.txt`](robots.txt) and [`sitemap.xml`](sitemap.xml) for complete crawl discovery across all 6 live static pages.
 
 ---
 
@@ -512,3 +521,5 @@ Detailed release notes and historical milestones are tracked in accordance with 
 
 Distributed under the terms of the **MIT License** — see [LICENSE](LICENSE) and [NOTICE](NOTICE) for details.
 Project marketing, keywords, and discoverability records are maintained in [MARKETING-LOG.txt](MARKETING-LOG.txt).
+
+*Idee & Abnahme: Geiger · Textassistenz: LLM-gestützt · Bild: KI-generiert*

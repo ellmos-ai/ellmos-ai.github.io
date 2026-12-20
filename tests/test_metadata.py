@@ -291,27 +291,29 @@ def test_sibling_ecosystem_matrix():
     content_de = readme_de.read_text(encoding="utf-8")
 
     siblings = [
-        "ellmos-ai/coma",
-        "ellmos-ai/clutch",
-        "ellmos-ai/MarbleRun",
-        "ellmos-ai/policy-registry",
-        "ellmos-ai/system-explorer",
-        "ellmos-ai/sqlite-transit-sync",
-        "ellmos-ai/workflowhooker",
-        "ellmos-ai/memoryhooker",
-        "ellmos-ai/swarm_ai",
-        "ellmos-ai/ellmos-filecommander-mcp",
-        "ellmos-ai/ellmos-codecommander-mcp",
-        "ellmos-ai/ellmos-controlcenter-mcp",
-        "dev-bricks/DevCenter",
-        "dev-bricks/CodeBox",
-        "file-bricks/ProFiler",
-        "open-bricks/open-bricks",
+        "open201miles/coma",
+        "open201miles/clutch",
+        "open201miles/marblerun",
+        "open201miles/policy-registry",
+        "open201miles/system-explorer",
+        "open201miles/sqlite-transit-sync",
+        "open201miles/workflowhooker",
+        "open201miles/memoryhooker",
+        "open201miles/swarm_ai",
+        "open201miles/filecommander-mcp",
+        "open201miles/codecommander-mcp",
+        "open201miles/controlcenter-mcp",
+        "13upto200/DevCenter",
+        "13upto200/CodeBox",
+        "13upto200/ProFiler",
+        "open-bricks/.github",
     ]
 
     for sibling in siblings:
         assert sibling in content_en, f"Sibling {sibling} missing in README.md"
         assert sibling in content_de, f"Sibling {sibling} missing in README_de.md"
+    assert "open-bricks/open-bricks" not in content_en, "Broken 404 link must not remain in README.md"
+    assert "open-bricks/open-bricks" not in content_de, "Broken 404 link must not remain in README_de.md"
 
 
 def test_llms_txt_contract():
@@ -408,7 +410,7 @@ def test_readme_version_and_date_recency():
 
     for content in (content_en, content_de):
         assert "version-0.1.3" in content, "Version badge 0.1.3 missing"
-        assert "2026--10--02" in content or "2026--09--24" in content, "Last-checked badge missing"
+        assert "2026--12--20" in content, "Last-checked badge missing"
 
 
 def test_llms_txt_version_and_date_recency():
@@ -417,7 +419,7 @@ def test_llms_txt_version_and_date_recency():
     content = llms_path.read_text(encoding="utf-8")
 
     assert "- **Current Version**: 0.1.3" in content
-    assert "- **Last Checked**: 2026-10-02" in content
+    assert "- **Last Checked**: 2026-12-20" in content
 
 
 def test_ci_timeout_minutes_contract():
@@ -585,3 +587,41 @@ def test_multi_host_gitignore_extended():
         "LOCK.dev.*",
     ):
         assert pattern in gitignore, f"Missing pattern in .gitignore: {pattern}"
+
+
+def test_seo_robots_and_sitemap_contract():
+    import xml.etree.ElementTree as ET
+
+    robots = ROOT / "robots.txt"
+    sitemap = ROOT / "sitemap.xml"
+    assert robots.is_file(), "robots.txt must exist"
+    assert sitemap.is_file(), "sitemap.xml must exist"
+
+    robots_text = robots.read_text(encoding="utf-8")
+    assert "Sitemap: https://ellmos-ai.github.io/sitemap.xml" in robots_text
+    assert "Disallow: /_tools/" in robots_text
+
+    tree = ET.parse(sitemap)
+    root = tree.getroot()
+    ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+    locs = {el.text for el in root.findall("sm:url/sm:loc", ns)}
+    expected = {
+        "https://ellmos-ai.github.io/",
+        "https://ellmos-ai.github.io/ecosystem.html",
+        "https://ellmos-ai.github.io/bundles.html",
+        "https://ellmos-ai.github.io/skills.html",
+        "https://ellmos-ai.github.io/stack-composer.html",
+        "https://ellmos-ai.github.io/plugins.html",
+        "https://ellmos-ai.github.io/llms.txt",
+    }
+    assert expected.issubset(locs), f"Missing sitemap URLs: {expected - locs}"
+
+
+def test_all_six_pages_documented():
+    pages = ("index.html", "ecosystem.html", "bundles.html", "skills.html", "stack-composer.html", "plugins.html")
+    for doc_name in ("README.md", "README_de.md", "llms.txt"):
+        text = (ROOT / doc_name).read_text(encoding="utf-8")
+        for page in pages:
+            assert page in text, f"{page} missing in {doc_name}"
+        assert "open201miles" in text, f"open201miles transition reference missing in {doc_name}"
+        assert "within12miles" not in text, f"Private org within12miles must not appear in {doc_name}"

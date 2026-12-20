@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /_tools/
+Disallow: /.github/
+
+Sitemap: https://ellmos-ai.github.io/sitemap.xml
